@@ -1,7 +1,7 @@
 <img width="582" alt="image" src="https://github.com/SpartaNBTTeam/newsfeed/assets/40863185/675558af-4c1d-4f89-a615-0f2258ebcc37">
 <br/>
 
-## 🕺🏻 재 사용 가능한 버튼 시스템 컴포넌트 입니다.
+## 🕺🏻 재사용 가능한 버튼 시스템 컴포넌트 입니다.
 
 - 기본 타입은 버튼입니다.
 - type="link"를 전달해주면, react router dom의 Link 컴포넌트를 사용합니다.
